@@ -4,7 +4,7 @@
 
 ## ブランチと成果物の配置
 
-- コードを変える作業の基点と PR の base は **`dev`**。GitHub の既定ブランチは `master` なので、PR を作るときは `gh pr create --base dev` のように明示する。
+- 作業の基点と PR の base は **`dev`**（文書だけの変更も同じ）。GitHub の既定ブランチは `master` なので、PR を作るときは `gh pr create --base dev` のように明示する。
 - 変更は、`npm run build` の成果物を eportal-saas に配置して初めて画面に反映される。Vue の `<style>` の変更は CSS 側に出るため、**`index.xxx.js`（配置先の名前は `file-manager.js`）と `style.xxx.css`（同 `file-manager.css`）の両方**を配置する。手順（pdf.js の版を変えたときの追加ファイルを含む）は eportal-saas の `README.md`「資料一覧画面のフロントエンド更新手順」を参照。
 
 ## ADR（Architecture Decision Records）
